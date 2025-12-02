@@ -1,0 +1,14 @@
+{
+  "workspace": {
+    "id": "99dd7aed-b864-404e-8fd7-8d16e1c78dba"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/Golf Club API.postman_collection.json"
+    ],
+    "environments": [],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}

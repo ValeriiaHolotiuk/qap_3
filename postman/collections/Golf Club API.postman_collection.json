@@ -1,0 +1,290 @@
+{
+  "info": {
+    "_postman_id": "e681cc6a-ee58-49ed-9cb1-666eff487e61",
+    "name": "Golf Club API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46826251",
+    "_collection_link": "https://valeriia-2267490.postman.co/workspace/99dd7aed-b864-404e-8fd7-8d16e1c78dba/collection/46826251-e681cc6a-ee58-49ed-9cb1-666eff487e61?action=share&source=collection_link&creator=46826251"
+  },
+  "item": [
+    {
+      "name": "http://localhost:3000/api/tournaments",
+      "id": "e441f558-e121-451d-83d4-07fc10035e9f",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"startDate\": \"2025-07-31\",\n  \"endDate\": \"2025-08-03\",\n  \"location\": \"St. John's Golf Club\",\n  \"entryFee\": 1000,\n  \"cashPrize\": 35000\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/tournaments",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "tournaments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/api/members",
+      "id": "86613517-fcc2-4289-a307-77cd2841739d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Olena Kovalenko\",\n  \"address\": \"12 Soborna Street, Kyiv, Ukraine\",\n  \"email\": \"olena.kovalenko@example.com\",\n  \"phoneNumber\": \"+380501234567\",\n  \"membershipStartDate\": \"2025-01-15\",\n  \"membershipDurationMonths\": 6,\n  \"membershipType\": \"premium\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/members",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "members"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/api/members",
+      "id": "ed485276-ef2e-4d2a-ac00-9e5afdd70938",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"startDate\": \"2025-07-31\",\n  \"endDate\": \"2025-08-03\",\n  \"location\": \"St. John's Golf Club\",\n  \"entryFee\": 1000,\n  \"cashPrize\": 35000\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/members",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "members"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/api/members",
+      "id": "dbaba52e-17dd-4f07-83ad-c8566d3f9612",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Olena Kovalenko\",\n  \"address\": \"12 Soborna Street, Kyiv, Ukraine\",\n  \"email\": \"olena.kovalenko@example.com\",\n  \"phoneNumber\": \"+380501234567\",\n  \"membershipStartDate\": \"2025-01-15\",\n  \"membershipDurationMonths\": 6,\n  \"membershipType\": \"premium\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/members",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "members"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/api/members",
+      "id": "4172e265-6248-4ffd-8ea6-ee111758b366",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Olena Kovalenko\",\n  \"address\": \"12 Soborna Street, Kyiv, Ukraine\",\n  \"email\": \"olena.kovalenko@example.com\",\n  \"phoneNumber\": \"+380501234567\",\n  \"membershipStartDate\": \"2025-01-15\",\n  \"membershipDurationMonths\": 6,\n  \"membershipType\": \"premium\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/members",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "members"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/api/tournaments/1/members/1",
+      "id": "fe9d05af-fb38-4a2e-ab28-f4d6e522bf76",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"startDate\": \"2025-07-31\",\n  \"endDate\": \"2025-08-03\",\n  \"location\": \"St. John's Golf Club\",\n  \"entryFee\": 1000,\n  \"cashPrize\": 35000\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/tournaments/1/members/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "tournaments",
+            "1",
+            "members",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/api/members",
+      "id": "10acbfff-0581-401f-81e7-d61f0fa7db22",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"startDate\": \"2025-07-31\",\n  \"endDate\": \"2025-08-03\",\n  \"location\": \"St. John's Golf Club\",\n  \"entryFee\": 1000,\n  \"cashPrize\": 35000\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/members",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "members"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/api/members",
+      "id": "242fcd29-3e5f-415c-a2c6-82440c361519",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Olena Kovalenko\",\n  \"address\": \"12 Soborna Street, Kyiv, Ukraine\",\n  \"email\": \"olena.kovalenko@example.com\",\n  \"phoneNumber\": \"+380501234567\",\n  \"membershipStartDate\": \"2025-01-15\",\n  \"membershipDurationMonths\": 6,\n  \"membershipType\": \"premium\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/members",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "members"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
