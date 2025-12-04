@@ -56,16 +56,14 @@ SCREENSHOTS
 6. Search Tournaments (startDate, location) 
 ![alt text](image-3.png)
 
-8. Docker running the API + DB (docker-compose up log)
+7. Docker running the API + DB (docker-compose up log)
 ![alt text](image-4.png)
 
-9. API running in browser (http://localhost:3000/)
+8. API running in browser (http://localhost:3000/)
 ![alt text](image-5.png)
 
-10. **AWS RDS setup (if completed)**  
-   *📸 Add Screenshot Here*
-
----
+9. AWS RDS setup 
+![alt text](image-6.png)
 
 HOW TO RUN LOCALLY
 
@@ -189,3 +187,11 @@ Example:
 POST /api/tournaments/1/members/1
 Get All Members in a Tournament
 GET /api/tournaments/:tournamentId/members
+
+
+
+I created a PostgreSQL RDS instance on AWS in the us-east-2 region.  
+I updated my API `.env` file with the RDS endpoint, port, username, and password.  
+To allow my API to connect, I modified the RDS security group to allow inbound traffic on port 5432 from my local IP.  
+
+The API successfully connected to RDS, synchronized all models, and allowed creation and retrieval of members and tournaments using the remote AWS database.
